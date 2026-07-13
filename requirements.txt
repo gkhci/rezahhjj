@@ -1,3 +1,2 @@
-pkg update
-pkg install python
-pip install python-telegram-bot
+python-telegram-bot
+qrcode
